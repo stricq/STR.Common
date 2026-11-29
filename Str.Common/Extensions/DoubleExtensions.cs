@@ -16,9 +16,7 @@ public static class DoubleExtensions {
         //
         // If the signs are different, return false except for +0 and -0.
         //
-        if (longValue1 >> 63 != longValue2 >> 63) {
-            return Value1 == 0d && Value2 == 0d;
-        }
+        if (longValue1 >> 63 != longValue2 >> 63) return Value1 == 0d && Value2 == 0d;
 
         long diff = Math.Abs(longValue1 - longValue2);
 

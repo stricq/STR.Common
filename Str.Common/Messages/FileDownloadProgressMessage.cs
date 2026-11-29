@@ -7,7 +7,7 @@ namespace Str.Common.Messages;
 [SuppressMessage("ReSharper", "UnusedMember.Global",               Justification = "This is a library.")]
 [SuppressMessage("ReSharper", "MemberCanBePrivate.Global",         Justification = "This is a library.")]
 [SuppressMessage("ReSharper", "UnusedAutoPropertyAccessor.Global", Justification = "This is a library.")]
-public class FileDownloadProgressMessage : MessageBase {
+public record FileDownloadProgressMessage : MessageBase {
 
     public long BytesCurrent { get; set; }
 
@@ -25,7 +25,7 @@ public class FileDownloadProgressMessage : MessageBase {
 [SuppressMessage("ReSharper", "MemberCanBePrivate.Global",           Justification = "This is a library.")]
 [SuppressMessage("ReSharper", "UnusedAutoPropertyAccessor.Global",   Justification = "This is a library.")]
 [SuppressMessage("ReSharper", "AutoPropertyCanBeMadeGetOnly.Global", Justification = "This is a library.")]
-public class FileDownloadProgressMessage<T> : FileDownloadProgressMessage where T : class {
+public record FileDownloadProgressMessage<T> : FileDownloadProgressMessage where T : class {
 
     public T? State { get; set; }
 

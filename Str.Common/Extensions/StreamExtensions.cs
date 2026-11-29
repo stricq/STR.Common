@@ -48,7 +48,7 @@ public static class StreamExtensions {
 
             total += bufl[bufno];
 
-            if (message != null) message.BytesCurrent = total;
+            message?.BytesCurrent = total;
 
             callback?.Invoke(message);
             //
@@ -77,7 +77,7 @@ public static class StreamExtensions {
         //
         if (write != null) await write.Fire();
 
-        if (message != null) message.IsComplete = true;
+        message?.IsComplete = true;
 
         callback?.Invoke(message);
     }

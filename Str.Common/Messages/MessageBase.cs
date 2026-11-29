@@ -1,7 +1,7 @@
 ﻿namespace Str.Common.Messages;
 
 
-public class MessageBase {
+public record MessageBase {
 
     protected MessageBase() { }
 
